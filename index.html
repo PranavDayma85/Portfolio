@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Portfolio</a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#portfolio">Internships and Projects</a></li>
+                <li><a href="#credentials">Credentials</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <header id="hero" class="hero-section">
+        <div class="hero-content">
+            <h1>Hi, I'm <span class="highlight">Pranav Choudhary</span></h1>
+            <p>Law student and B.Tech Graduate | Aspiring Legal Professional</p>
+            <p class="hero-subtext">Actively seeking an opportunity to hone legal skills.</p>
+            
+            <div><a href="#about" class="btn">About Me</a></div>
+            <p>     </p>
+            <div>
+                <a href="#portfolio" class="btn">View My Work</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <h2>About Me</h2>
+        <div class="about-container">
+            <div class="about-text">
+                <p>I am a law student with a rigorous B.Tech background, uniquely positioned at the intersection of technology and the law. Moving from engineering to legal frameworks allows me to approach complex legal challenges with an analytical, systems-oriented mindset.</p>
+                <p>As a performance-driven and diligent professional, I excel at breaking down technical concepts, adapting rapidly to fast-evolving environments, and communicating arguments with precision. I am actively seeking an opportunity to apply this multi-disciplinary edge and hone my legal skills in a practical, forward-thinking environment.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Internships and Projects Section -->
+    <section id="portfolio" class="portfolio-section">
+        <h2>Internships and Projects</h2>
+        <div class="portfolio-grid">
+            
+            <!-- New Internship Entry -->
+            <div class="portfolio-card internship-card">
+                <div class="card-icon"><i class="fa-solid fa-gavel"></i></div>
+                <h3>Legal Intern</h3>
+                <div class="card-date">05/08/2025 - 05/09/2025</div>
+                <h4 class="office-title">Under Advocate Rohit Goel</h4>
+                
+                <ul class="card-list">
+                    <li><strong>Legal Research:</strong> Utilized <em>Manupatra</em> and <em>IndianKanoon</em> to analyze critical electronic evidence frameworks, focusing on <strong>Section 65B of the Indian Evidence Act, 1872</strong> (now Section 63 of the BSA, 2023), alongside corporate representation protocols under <strong>Order 3 Rule 1 & 2 of CPC</strong> and <strong>Section 138 of the NI Act, 1881</strong>.</li>
+                    <li><strong>Alternative Dispute Resolution:</strong> Observed real-time mediation proceedings resolving commercial conflicts under Section 138 of the NI Act.</li>
+                    <li><strong>Court Proceedings:</strong> Attended litigation sessions in District courts and Delhi High Court detailing Suits for Recovery, Declarations and Permanent Injunctions, and matters filed under the Protection of Women from Domestic Violence Act.</li>
+                    <li><strong>Practical Operations:</strong> Observed procedural cross-examinations and actively learned e-filing procedure.</li>
+                </ul>
+            </div>
+
+            <!-- Existing Project 1 -->
+            <div class="portfolio-card internship-card">
+                <div class="card-icon"><i class="fa-solid fa-robot"></i></div>
+                <div class="card-date">March 2022 - December 2022</div>
+                <h3>Robotic Process Automation (RPA) Developer</h3>
+                <h4 class="office-title">KMG Infotech Pvt. Ltd.</h4>
+                
+                <ul class="card-list">
+                    <li><strong>Process Optimization:</strong> Architected and deployed highly resilient end-to-end automation workflows using the enterprise-standard <strong>Robotic Enterprise (RE) Framework</strong>.</li>
+                    <li><strong>Intelligent Data Extraction:</strong> Designed and implemented Machine Learning (ML) document-understanding models alongside Advanced OCR (Optical Character Recognition) to parse unstructured data from scanned documents.</li>
+                    <li><strong>Data Parsing:</strong> Leveraged precise regular expressions (Regex) to programmatically scrub, validate, and isolate critical business data points during automated execution.</li>
+                </ul>
+            </div>
+
+            <!-- Existing Project 2 -->
+           <div class="portfolio-card internship-card">
+                <div class="card-icon"><i class="fa-solid fa-brain"></i></div>
+                <div class="card-date">Technical Project</div>
+                <h3>Brain Tumor Detection using Machine Learning</h3>
+                <h4 class="office-title">Objective: Recognizing Tumors via MRI Scan Image Processing</h4>
+                
+                <ul class="card-list">
+                    <li><strong>Role & Execution:</strong> Applied deep Convolutional Neural Networks (CNN) directly to MRI scanned imagery, building and fine-tuning advanced image-processing layers.</li>
+                    <li><strong>Technologies & Models:</strong> Programmed in <strong>Python</strong> to implement and compare prominent deep learning architectures, including <strong>ResNet</strong>, <strong>VGG16</strong>, and <strong>VGG19</strong> frameworks.</li>
+                    <li><strong>Key Performance Outcome:</strong> Successfully mitigated a heavily restricted dataset constraint (~250 input images) to achieve an exceptional classification <strong>accuracy of 97.36%</strong> in recognizing brain tumors.</li>
+                </ul>
+            </div>
+        </section>
+<!-- Certifications and Participations Section -->
+    <section id="credentials" class="credentials-section">
+        <h2>Certifications & Participations</h2>
+        <div class="credentials-content">
+            
+            <!-- Category 1: Technical & Professional Certifications -->
+            <div class="credentials-column">
+                <h3><i class="fa-solid fa-certificate"></i> Certifications</h3>
+                <ul class="credential-list">
+                    <li>
+                        <span class="cred-year">2022</span>
+                        <div class="cred-details">
+                            <strong>RPA Developer Learning Plan</strong>
+                            <p>UiPath Partners</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="cred-year">2021</span>
+                        <div class="cred-details">
+                            <strong>Principles of Secure Coding</strong>
+                            <p>Software Security Architecture Framework</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="cred-year">2020</span>
+                        <div class="cred-details">
+                            <strong>UX Design Fundamentals</strong>
+                            <p>User Experience & Design Thinking Foundations</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="cred-year">2019</span>
+                        <div class="cred-details">
+                            <strong>MongoDB Certified Developer Path</strong>
+                            <p>NoSQL Database Management & Architecture</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="cred-year">2017</span>
+                        <div class="cred-details">
+                            <strong>Lean Six Sigma - Yellow Belt Training</strong>
+                            <p>Process Optimization & Quality Management Frameworks</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Category 2: Forums & Participations -->
+            <div class="credentials-column">
+                <h3><i class="fa-solid fa-users-rectangle"></i> Forums & Conclaves</h3>
+                <ul class="credential-list">
+                    <li>
+                        <span class="cred-year">2018</span>
+                        <div class="cred-details">
+                            <strong>Annual Quality Conclave</strong>
+                            <p>American Society for Quality (ASQ)</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="cred-year">2018</span>
+                        <div class="cred-details">
+                            <strong>Youth Speak Forum</strong>
+                            <p>Hosted by AIESEC at IIT Delhi</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </section>    
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <h2>Get In Touch</h2>
+        
+        <div class="contact-direct">
+            <a href="mailto:your.email@example.com" class="contact-link">
+                <i class="fa-solid fa-envelope"></i>
+                <span>pranav.dayma85@gmail.com</span>
+            </a>
+            <a href="tel:+1234567890" class="contact-link">
+                <i class="fa-solid fa-phone"></i>
+                <span>+91-7011462456</span>
+            </a>
+        </div>
+    </section>
+
+
+    <footer>
+        <p>&copy; 2026 Pranav Choudhary</p>
+        <div class="social-icons">
+            <a href="https://www.linkedin.com/in/pranav-choudhary-223847140/"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="#"><i class="fa-brands fa-github"></i></a>
+            <a href="#"><i class="fa-brands fa-upwork"></i></a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
